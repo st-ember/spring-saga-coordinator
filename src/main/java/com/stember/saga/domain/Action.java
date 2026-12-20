@@ -1,0 +1,13 @@
+package com.stember.saga.domain;
+
+public enum Action {
+    CREATE_SAGA,
+    CREATE_ORDER,
+    RESERVE_INVENTORY,
+    CHARGE_PAYMENT,
+    CONFIRM_PAYMENT,
+    COMPLETE_SAGA,
+    COMPENSATE_ORDER,
+    COMPENSATE_INVENTORY,
+    COMPENSATE_PAYMENT
+}
